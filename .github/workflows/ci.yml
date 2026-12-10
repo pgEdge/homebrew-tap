@@ -16,7 +16,7 @@ jobs:
       # Checks out and taps this repository as pgedge/tap. Without the
       # token, git prompts for credentials on a non-public repository
       # and retries with backoff until the job is cancelled.
-      - uses: Homebrew/actions/setup-homebrew@61b401267256bb9c047d6d1481b176d5772a0ba7 # main
+      - uses: Homebrew/actions/setup-homebrew@b5774e604ae5b43db5b6eb59a831cb604f1ce660 # main
         with:
           token: ${{ github.token }}
       - name: brew style
